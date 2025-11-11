@@ -1,0 +1,614 @@
+body {
+  background-color: #000;
+  color: white;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navigation Bar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  background-color: rgb(13, 13, 13);
+  box-shadow: 2px 2px 2px rgba(255, 0, 0, 0.1);
+}
+
+nav > a {
+  text-decoration: none;
+}
+
+.NavBox1 {
+  display: flex;
+  align-items: center;
+  transition: 0.5s;
+}
+
+.NavBox1:hover {
+  transform: scale(1.1);
+  margin-left: 20px;
+  cursor: default;
+}
+
+.NavBox1 img {
+  width: 50px;
+  vertical-align: middle;
+}
+
+.NavBox1 p {
+  font-size: 37px;
+  margin: 0 0 0 10px;
+  font-weight: bold;
+  color: rgb(222, 0, 0);
+}
+
+.LinkContent {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.LinkContent a {
+  text-decoration: none;
+  color: white;
+  font-size: 23px;
+  transition: 0.5s;
+  height: 100%;
+}
+
+.LinkContent a:hover {
+  color: rgb(222, 0, 0);
+  transform: scale(1.1);
+}
+
+.NavBox2 {
+  display: flex;
+  align-items: center;
+  color: white;
+  transition: 0.5s;
+}
+
+.NavBox2:hover {
+  transform: scale(1.1);
+  margin-right: 20px;
+}
+
+.NavBox2 p {
+  font-size: 20px;
+  margin: 0;
+}
+
+.NavBox2 img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+/* DropDown Menu */
+.Dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.Dropdown a {
+  display: inline-block;
+  transition: 0.5s;
+  padding: 5px 0;
+}
+
+.Dropdown a:hover {
+  color: rgb(222, 0, 0);
+  transform: scale(1.1);
+}
+
+.DropdownContent {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: -50px;
+  background-color: rgb(20, 20, 20);
+  border-radius: 5px;
+  min-width: 150px;
+  z-index: 1;
+  text-align: center;
+  border: 0.5px solid rgba(255, 0, 0, 0.2);
+}
+
+.DropdownContent a {
+  color: white;
+  padding: 15px 16px;
+  text-decoration: none;
+  display: block;
+  font-size: 18px;
+  border-bottom: 1px solid rgba(255, 0, 0, 0.1);
+}
+
+.DropdownContent a:hover {
+  background-color: rgb(30, 30, 30);
+  color: rgb(222, 0, 0);
+}
+
+.Dropdown:hover .DropdownContent {
+  display: block;
+  border-radius: 20px;
+}
+
+/* AboutTop */
+
+.AboutTopSection {
+  scale: 20px;
+  height: 600px;
+  background-image: url(Assets/AboutUsAssets/AboutUsBackground.png);
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-top: 1px solid rgba(222, 0, 0, 0.2);
+  border-bottom: 1px solid rgba(222, 0, 0, 0.2);
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 600px;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.AboutTopSection p {
+  position: relative;
+  opacity: 100%;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  transition: 0.2s ease-in-out;
+}
+
+.AboutTopSection p:hover {
+  transform: scale(1.1);
+  color: rgb(222, 0, 0);
+  cursor: default;
+}
+
+.AboutTopSection p+p {
+  color: white;
+  font-size: 20px;
+  width: 700px;
+  text-align: center;
+  word-spacing: 5px;
+  font-weight: 100;
+  transition: 0.2s ease-in-out;
+}
+
+.AboutTopSection p+p:hover {
+  color: white;
+  transform: scale(1.05);
+}
+
+.AboutTopSection img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Founder */
+
+.FounderBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.FounderBox .Title {
+  margin-top: 100px;
+  text-align: center;
+  font-size: xxx-large;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 10px rgba(255, 75, 43, 0.7);
+  cursor: default;
+}
+
+.Founder {
+  width: 100%;
+}
+
+.FounderContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 400px;
+  margin: 20px;
+  border: 3px solid rgb(222, 0, 0);
+  border-radius: 30px;
+  padding: 30px;
+  margin-bottom: 100px;
+}
+
+.FounderContentBox {
+  display: flex;
+  gap: 60px;
+}
+
+.FounderContent > img {
+  margin-top: 20px;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid rgba(222, 0, 0, 0.5);
+  object-position: top;
+  transition: 0.2s;
+}
+
+.FounderContent > img:hover {
+  transform: scale(1.1);
+  margin-bottom: 10px;
+  border: 5px solid rgba(222, 0, 0, 1);
+}
+
+.FounderContent .Name {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 0;
+  cursor: default;
+}
+
+.FounderContent .Level {
+  margin-top: 10px;
+  margin-bottom: 0;
+  font-size: 25px;
+  font-style: italic;
+  color: rgb(222, 0, 0);
+  transition: 0.2s ease-in-out;
+}
+
+.FounderContent .Level:hover {
+  transform: scale(1.2);
+  margin: 20px 0px 10px 0px;
+  cursor: default;
+}
+
+.FounderContent .Desc {
+  margin-top: 15px;
+  width: 350px;
+  text-align: center;
+  font-size: 15px;
+  cursor: default;
+}
+
+.SocialBox {
+  margin: 20px 0px;
+  display: flex;
+  gap: 30px;
+}
+
+.SocialBox img {
+  width: 50px;
+  transition: 0.2s ease-in-out;
+}
+
+.SocialBox img:hover {
+  transform: scale(1.15);
+  padding: 0px 10px 8px 10px;
+  border-bottom: 2px solid rgb(222, 0, 0);
+}
+
+
+/* Footer */
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  box-shadow: 2px 2px 2px 2px rgba(255, 0, 0, 0.3);
+}
+
+.TopSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  background-color: rgb(13, 13, 13);
+}
+
+.TopSection .SocialText {
+  font-size: 20px;
+  width: 400px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgb(222, 0, 0);
+  transition: 0.5s;
+}
+
+.SocialText:hover {
+  color: rgb(222, 0, 0);
+  transform: scale(1.1);
+  cursor: default;
+  border-bottom: 1px solid white;
+  padding: 10px 0;
+}
+
+.TopSection .Socials {
+  display: flex;
+  margin: 10px 0 30px 0;
+  gap: 20px;
+}
+
+.TopSection .TopText {
+  font-size: 30px;
+  color: rgb(222, 0, 0);
+  transition: 0.5s;
+}
+
+.TopSection .TopText:hover {
+  transform: scale(1.1);
+  padding-bottom: 10px;
+  cursor: default;
+}
+
+.TopSection .Desc,
+.TopSection p {
+  margin: 20px 0 15px 0;
+  width: 1000px;
+  text-align: center;
+}
+
+.TopSection img {
+  width: 35px;
+  height: 35px;
+  border-radius: 10px;
+  transition: 0.5s;
+}
+
+.TopSection img:hover {
+  transform: scale(1.5);
+  padding: 0 10px;
+}
+
+.BottomSection {
+  background-color: rgb(10, 10, 10);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  color: rgb(139, 0, 0);
+}
+
+ /* Mobile Responsive Styles */
+@media screen and (max-width: 800px) {
+  nav {
+    flex-wrap: wrap;
+    padding: 15px 20px;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .NavBox1 {
+    margin: 0 auto;
+    justify-content: center;
+    width: 100%;
+    padding: 0;
+  }
+
+  .NavBox1:hover {
+    padding: 0;
+  }
+
+  .NavBox1 p {
+    font-size: 28px;
+  }
+
+  .LinkContent {
+    width: 100%;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+
+  .LinkContent a {
+    font-size: 18px;
+  }
+  
+  .Dropdown > a {
+    font-size: 18px;
+  }
+
+  .DropdownContent {
+    left: 0;
+    min-width: 120px;
+  }
+
+  .NavBox2 {
+    margin: 0 auto;
+    width: 100%;
+    justify-content: center;
+    padding-top: 10px;
+    font-size: 30px;
+  }
+
+  .NavBox2 p {
+    font-size: 16px;
+  }
+
+  .AboutTopSection {
+    height: 300px;
+    background-image: url(Assets/AboutUsAssets/AboutUsBackground.png);
+    background-position: center;
+  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid rgba(222, 0, 0, 0.2);
+    border-bottom: 1px solid rgba(222, 0, 0, 0.2);
+  }
+  
+  .overlay {
+    position: absolute;
+    width: 100%;
+    height: 300px;
+    background-color: rgba(0, 0, 0, 0.7);
+  }
+  
+  .AboutTopSection p {
+    position: relative;
+    opacity: 100%;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    transition: 0.2s ease-in-out;
+  }
+  
+  .AboutTopSection p:hover {
+    transform: scale(1.1);
+    color: rgb(222, 0, 0);
+    cursor: default;
+  }
+  
+  .AboutTopSection p+p {
+    color: white;
+    font-size: 15px;
+    width: 700px;
+    text-align: center;
+    word-spacing: 5px;
+    font-weight: 100;
+    transition: 0.2s ease-in-out;
+  }
+  
+  .AboutTopSection p+p:hover {
+    color: white;
+    transform: scale(1.05);
+  }
+  
+  .AboutTopSection img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .FounderBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .FounderBox .Title {
+    margin-top: 100px;
+    text-align: center;
+    font-size: xxx-large;
+    font-weight: bold;
+    background: linear-gradient(90deg, #ff416c, #ff4b2b);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 10px rgba(255, 75, 43, 0.7);
+    cursor: default;
+  }
+  
+  .Founder {
+    width: 100%;
+  }
+  
+  .FounderContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 250px;
+    margin: 30px;
+    border: 3px solid rgb(222, 0, 0);
+    border-radius: 30px;
+    padding: 20px;
+    margin-bottom: 100px;
+  }
+  
+  .FounderContentBox {
+    display: flex;
+    gap: 35px;
+  }
+  
+  .FounderContent > img {
+    margin-top: 20px;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid rgba(222, 0, 0, 0.5);
+    object-position: top;
+    transition: 0.2s;
+  }
+    
+  .FounderContent .Name {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 0;
+    cursor: default;
+  }
+  
+  .FounderContent .Level {
+    margin-top: 10px;
+    margin-bottom: 0;
+    font-size: 20px;
+    font-style: italic;
+    color: rgb(222, 0, 0);
+    transition: 0.2s ease-in-out;
+  }
+  
+  .FounderContent .Desc {
+    margin-top: 15px;
+    width: 200px;
+    text-align: center;
+    font-size: 12px;
+    cursor: default;
+  }
+  
+  .SocialBox {
+    margin: 20px 0px;
+    display: flex;
+    gap: 15px;
+  }
+  
+  .SocialBox img {
+    width: 30px;
+    transition: 0.2s ease-in-out;
+  }
+  
+  footer {
+    font-size: 14px;
+  }
+
+  .TopSection .TopText {
+    font-size: 30px;
+  }
+
+  .TopSection .SocialText {
+    width: 100%;
+    font-size: 16px;
+    border-bottom: 1px solid rgb(222, 0, 0);
+  }
+
+  .TopSection .Desc {
+    width: 90vw;
+    font-size: 17px;
+  }
+
+  .TopSection .Socials {
+    gap: 40px;
+  }
+
+  .TopSection .Socials img {
+    width: 50px;
+    height: 50px;
+  }
+}

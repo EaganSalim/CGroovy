@@ -1,0 +1,540 @@
+/* Navigation Bar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  background-color: rgb(13, 13, 13);
+  box-shadow: 2px 2px 2px rgba(255, 0, 0, 0.1);
+}
+
+nav > a {
+  text-decoration: none;
+}
+
+.NavBox1 {
+  display: flex;
+  align-items: center;
+  transition: 0.5s;
+}
+
+.NavBox1:hover {
+  transform: scale(1.1);
+  margin-left: 20px;
+  cursor: default;
+}
+
+.NavBox1 img {
+  width: 50px;
+  vertical-align: middle;
+}
+
+.NavBox1 p {
+  vertical-align: middle;
+  font-size: 37px;
+  margin-left: 12px;
+  margin: 0 0 0 10px;
+  font-weight: bold;
+  color: rgb(222, 0, 0);
+}
+
+.LinkContent {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.LinkContent a {
+  text-decoration: none;
+  color: white;
+  font-size: 23px;
+  transition: 0.5s;
+  height: 100%;
+}
+
+.LinkContent a:hover {
+  color: rgb(222, 0, 0);
+  transform: scale(1.1);
+}
+
+.NavBox2{
+  display: flex;
+  align-items: center;
+  color: white;
+  transition: 0.5s;
+}
+
+.NavBox2:hover{
+  transform: scale(1.1);
+  margin-right: 20px;
+}
+
+.NavBox2 p {
+  font-size: 20px;
+  margin: 0;
+}
+
+.NavBox2 img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+/* DropDown menu */
+.Dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.Dropdown a {
+  display: inline-block;
+  transition: 0.5s;
+  padding: 5px 0;
+}
+
+.Dropdown a:hover {
+  color: rgb(222, 0, 0);
+  transform: scale(1.1);
+}
+
+/* Dropdown content */
+.DropdownContent {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: -50px;
+  background-color: rgb(20, 20, 20);
+  border-radius: 30px;
+  min-width: 150px;
+  z-index: 1;
+  border-radius: 5px;
+  text-align: center;
+  border: 0.5px solid rgba(255, 0, 0, 0.2);;
+}
+
+.DropdownContent a {
+  color: white;
+  padding: 15px 16px;
+  text-decoration: none;
+  display: block;
+  font-size: 18px;
+  border-bottom: 1px solid rgba(255, 0, 0, 0.1);;
+}
+
+.DropdownContent a:hover {
+  background-color: rgb(30, 30, 30);
+  color: rgb(222, 0, 0);
+}
+
+.Dropdown:hover .DropdownContent {
+  display: block;
+  border-radius: 20px;
+}
+    
+  /* Body */
+  body {
+    background-color: #000;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .SongDetailContent {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    justify-content: center;
+  }
+
+  .SongLeft {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .SongImage {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+    transition: 0.2s ease-in-out;
+  }
+
+  .SongInfo h3,
+  .SongInfo h4 {
+    margin: 5px 0;
+    text-align: center;
+  }
+
+  .SongRight {
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    min-width: 300px;
+    max-width: 500px;
+    text-align: center;
+  }
+
+  .SongDescription {
+    font-size: 16px;
+    color: #ccc;
+    margin-bottom: 20px;
+  }
+
+  .SongPlayButton audio {
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 20px;
+  }
+
+  .SongLyric {
+    text-align: right;
+  }
+
+  .LyricButton {
+    color: #ff4b2b;
+    font-weight: bold;
+    text-decoration: none;
+    border: 1px solid #ff4b2b;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: 0.2s;
+  }
+
+  .LyricButton:hover {
+    background-color: #ff4b2b;
+    color: white;
+  }
+
+  .Lyric {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+  
+  .LyricContent {
+    background-color: #111;
+    margin: 10% auto;
+    padding: 20px;
+    border: 1px solid #ff4b2b;
+    width: 80%;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 0 15px #ff4b2b;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .LyricScroll {
+    height: 100%;
+    margin-top: 20px;
+    padding-right: 10px;
+    line-height: 2;
+    overflow-y: scroll;
+    margin: 0 auto;
+    scrollbar-width: none;
+  }
+  
+  .CloseButton {
+    color: #ff4b2b;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .CloseButton:hover {
+    color: white;
+  }
+
+  .LyricContainer {
+    margin-top: 20px;
+    padding: 20px;
+    width: 100%;
+    max-width: 1000px;
+    background-color: #111;
+    border: 1px solid #ff4b2b;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 0 15px #ff4b2b;
+  }
+  
+  #lyricBox {
+    display: none;
+    position: relative;
+    border-radius: 20px;
+    padding: 20px 20px 20px 50px;
+    background-color: rgb(13, 13, 13);
+    width: 800px;
+    line-height: 2;
+    font-size: 20px;
+    color: white;
+  }
+  
+  #lyricBox.show {
+    position: relative;
+    visibility: visible;
+    opacity: 1;
+  }
+
+  /* Footer */
+  footer {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 2px 2px 2px 2px rgba(255, 0, 0, 0.3);
+  }
+
+  .TopSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background-color: rgb(13, 13, 13);
+  }
+
+  .TopSection .TopText {
+    font-size: 30px;
+    color: rgb(222, 0, 0);
+    transition: 0.5s;
+  }
+
+  .TopSection .TopText:hover {
+    transform: scale(1.1);
+    padding-bottom: 10px;
+    cursor: default;
+  }
+
+  .TopSection .Desc,
+  .TopSection p {
+    margin: 20px 0 15px 0;
+    width: 1000px;
+    text-align: center;
+  }
+
+  .TopSection .SocialText {
+    font-size: 20px;
+    width: 400px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgb(222, 0, 0);
+    transition: 0.5s;
+  }
+
+  .TopSection .SocialText:hover {
+    color: rgb(222, 0, 0);
+    transform: scale(1.1);
+    cursor: default;
+    border-bottom: 1px solid white;
+    padding: 10px 0;
+  }
+
+  .TopSection .Socials {
+    display: flex;
+    margin: 10px 0 30px 0;
+    gap: 20px;
+  }
+
+  .TopSection img {
+    width: 35px;
+    height: 35px;
+    border-radius: 10px;
+    transition: 0.5s;
+  }
+
+  .TopSection img:hover {
+    transform: scale(1.5);
+    padding: 0 10px;
+  }
+
+  .BottomSection {
+    background-color: rgb(10, 10, 10);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    color: rgb(139, 0, 0);
+  }
+
+/* Mobile Responsive Styles */
+@media screen and (max-width: 800px) {
+  nav {
+    flex-wrap: wrap;
+    padding: 15px 20px;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .NavBox1 {
+    margin: 0 auto;
+    justify-content: center;
+    width: 100%;
+    padding: 0;
+  }
+
+  .NavBox1:hover {
+    padding: 0;
+  }
+
+  .NavBox1 p {
+    font-size: 28px;
+  }
+
+  .LinkContent {
+    width: 100%;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+
+  .LinkContent a {
+    font-size: 18px;
+  }
+  
+  .Dropdown > a {
+    font-size: 18px;
+  }
+
+  .DropdownContent {
+    left: 0;
+    min-width: 120px;
+  }
+
+  .NavBox2 {
+    margin: 0 auto;
+    width: 100%;
+    justify-content: center;
+    padding-top: 10px;
+    font-size: 30px;
+  }
+
+  .NavBox2 p {
+    font-size: 16px;
+  }
+
+.SongRight {
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  min-width: 300px;
+  max-width: 450px;
+  text-align: center;
+}
+
+.SongLyric {
+  text-align: right;
+}
+
+.Lyric {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.LyricContent {
+  background-color: #111;
+  margin: 10% auto;
+  padding: 20px;
+  border: 1px solid #ff4b2b;
+  width: 80%;
+  border-radius: 10px;
+  color: white;
+  box-shadow: 0 0 15px #ff4b2b;
+  position: relative;
+  overflow: hidden;
+}
+
+.LyricScroll {
+  height: 100%;
+  margin-top: 20px;
+  padding-right: 10px;
+  line-height: 2;
+  overflow-y: scroll;
+  margin: 0 auto;
+  scrollbar-width: none;
+}
+
+  footer {
+    font-size: 14px;
+  }
+
+  .TopSection .TopText {
+    font-size: 30px;
+  }
+
+  .TopSection .SocialText {
+    width: 100%;
+    font-size: 16px;
+    border-bottom: 1px solid rgb(222, 0, 0);
+  }
+
+  .TopSection .Desc {
+    width: 90vw;
+    font-size: 17px;
+  }
+
+  .TopSection .Socials {
+    gap: 40px;
+  }
+
+  .TopSection .Socials img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .LyricContainer {
+    margin-top: 20px;
+    padding: 20px;
+    width: 100%;
+    max-width: 1000px;
+    background-color: #111;
+    border: 1px solid #ff4b2b;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 0 15px #ff4b2b;
+  }
+  
+  #lyricBox {
+    display: none;
+    position: relative;
+    border-radius: 20px;
+    padding: 20px 20px 20px 20px;
+    background-color: rgb(13, 13, 13);
+    width: 700px;
+    line-height: 2;
+    font-size: 18px;
+    color: white;
+  }
+  
+  #lyricBox.show {
+    position: relative;
+    visibility: visible;
+    opacity: 1;
+  }
+}

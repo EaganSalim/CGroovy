@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration</title>
+  <link rel="icon" href="Assets/LogoIcon.png">
+  <link rel="stylesheet" href="Register.css">
+  <link rel="icon" href="/Assets/Song'sDetailAssets/LogoIcon.png" />
+</head>
+<body>
+
+  <div class="MiddleBox">
+
+    <div class="FormHeader">
+      <p class="FormTitle">
+        Sign Up
+      </p>
+    
+      <p class="BrandTitle">
+        to <a href="Home.html"><span>CGroovy</span></a>
+      </p>
+    </div>
+    
+    <form action="">
+
+      <div class="InputBox">
+        <label for="name">Full Name</label>
+        <input type="text" name="FullName" id="name">
+        <span class="ErrorMsg" id="nameErrorMsg">tes</span>
+      </div>
+
+      <div class="InputBox">
+        <label for="email">Email Address</label>
+        <input type="email" name="Email" id="email">
+        <span class="ErrorMsg" id="emailErrorMsg">tes</span>
+      </div>
+
+      <div class="InputBox">
+        <label for="Password">Password</label>
+        <input type="password" name="Password" id="password">
+        <span class="ErrorMsg" id="passErrorMsg">tes</span>
+      </div>
+
+      <div class="InputBox">
+        <label for="Password">Confirm Password</label>
+        <input type="password" id="confirmPassword">
+        <span class="ErrorMsg" id="passCErrorMsg">tes</span>
+      </div>
+
+      <div class="InputBox">
+        <label for="Age">Age</label>
+        <input type="number" name="Age" id="age">
+        <span class="ErrorMsg" id="ageErrorMsg">tes</span>
+      </div>
+
+      <div class="InputBox">
+        <div class="GenderBox">
+          <p>Gender</p>
+          <div class="GenderContent">
+            <input type="radio" name="Gender" class="gender" value="Male" checked>
+            <p>Male</p>
+          </div>
+          <div class="GenderContent">
+            <input type="radio" name="Gender" class="gender" value="Female">
+            <p>Female</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="InputBox">
+        <div class="TermsContent">
+
+          <div class="TermBox1">
+            <input type="checkbox" name="Agree" id="terms" value="termsAgreed">
+            <p>I agree to the <a href="">Terms & Conditions</a></p>
+          </div>
+          
+          <span class="ErrorMsg" id="termsErrorMsg">tes</span>
+        </div>
+      </div>
+
+      <button type="submit" id="submit">Sign Up</button>
+
+      <div class="InputBox">
+        <p class="Note">By Signing up to create an account, you are accepting our terms of service and privacy policy</p>
+      </div>
+
+    </form>
+
+    <script src="jquery-3.6.0.min.js"></script>
+    <script src="Register.js"></script>
+    <!-- <script src="RegisterJQUERY.js"></script> -->
+
+  </div>
+</body>
+</html>

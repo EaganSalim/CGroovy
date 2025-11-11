@@ -1,0 +1,764 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    background-color: rgb(13, 13, 13);
+    box-shadow: 2px 2px 2px rgba(255, 0, 0, 0.1);
+  }
+  
+  nav > a {
+    text-decoration: none;
+  }
+  
+  .NavBox1 {
+    display: flex;
+    align-items: center;
+    transition: 0.5s;
+  }
+  
+  .NavBox1:hover {
+    transform: scale(1.1);
+    margin-left: 20px;
+    cursor: default;
+  }
+  
+  .NavBox1 img {
+    width: 50px;
+    vertical-align: middle;
+  }
+  
+  .NavBox1 p {
+    vertical-align: middle;
+    font-size: 37px;
+    margin-left: 12px;
+    margin: 0 0 0 10px;
+    font-weight: bold;
+    color: rgb(222, 0, 0);
+  }
+  
+  .LinkContent {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+  }
+  
+  .LinkContent a {
+    text-decoration: none;
+    color: white;
+    font-size: 23px;
+    transition: 0.5s;
+    height: 100%;
+  }
+  
+  .LinkContent a:hover {
+    color: rgb(222, 0, 0);
+    transform: scale(1.1);
+  }
+  
+  .NavBox2{
+    display: flex;
+    align-items: center;
+    color: white;
+    transition: 0.5s;
+  }
+  
+  .NavBox2:hover{
+    transform: scale(1.1);
+    margin-right: 20px;
+  }
+  
+  .NavBox2 p {
+    font-size: 20px;
+    margin: 0;
+  }
+  
+  .NavBox2 img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-left: 10px;
+  }
+  
+  /* DropDown menu */
+  .Dropdown {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .Dropdown a {
+    display: inline-block;
+    transition: 0.5s;
+    padding: 5px 0;
+  }
+  
+  .Dropdown a:hover {
+    color: rgb(222, 0, 0);
+    transform: scale(1.1);
+  }
+  
+  /* Dropdown content */
+  .DropdownContent {
+    display: none;
+    position: absolute;
+    top: 40px;
+    left: -50px;
+    background-color: rgb(20, 20, 20);
+    border-radius: 30px;
+    min-width: 150px;
+    z-index: 1;
+    border-radius: 5px;
+    text-align: center;
+    border: 0.5px solid rgba(255, 0, 0, 0.2);;
+  }
+  
+  .DropdownContent a {
+    color: white;
+    padding: 15px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 18px;
+    border-bottom: 1px solid rgba(255, 0, 0, 0.1);;
+  }
+  
+  .DropdownContent a:hover {
+    background-color: rgb(30, 30, 30);
+    color: rgb(222, 0, 0);
+  }
+  
+  .Dropdown:hover .DropdownContent {
+    display: block;
+    border-radius: 20px;
+  }
+
+/* Body */
+body {
+    background-color: #000;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.SongsCollection {
+    padding: 20px;
+    flex: 1;
+}
+
+.SongsCollectionTitle{
+    font-size: 30px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    text-align: center;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px rgba(255, 255, 255, 0.3s);
+    background: linear-gradient(90deg, #ff416c, #ff4b2b);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 0px 10px rgba(255, 75, 43, 0.7);
+    cursor: default;
+}
+
+/* Pop Songs */
+.AnchorSongDetail {
+  text-decoration: none;
+  color: white;
+}
+
+.PopSongsContainer h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    margin-left: 10px;
+}
+
+.PopSongsCollection {
+    display: flex;
+    gap: 25px;
+    padding-bottom: 10px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 10px;
+    scrollbar-width: thin; 
+    scrollbar-color: rgba(139, 0, 0, 0.7) #000; 
+    min-height: 280px;
+}
+
+.PopSongsCollection:hover {
+  scrollbar-color: rgb(255, 0, 0) #000;
+}
+
+.PopSongs {
+    min-width: 200px;
+    max-width: 200px;
+    background-color: transparent;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.PopSongs:hover {
+    transform: scale(1.05);
+}
+
+.PopSongs img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.PopSongs h3 {
+    font-size: 16px;
+    margin: 10px 0 1px 0;
+}
+
+.PopSongs h4 {
+    font-size: 14px;
+    color: #bbb;
+    margin: 0;
+    display: block;
+    white-space: normal;
+}
+
+.PopSongs h5 {
+    font-size: 12px;
+    color: #888;
+    margin-top: 15px;
+    text-align: left;
+    display: block;
+    white-space: normal;
+}
+
+.PlayButton {
+    position: absolute;
+    top: 48%;
+    left: 80%;
+    transform: translate(-50%, -50%);
+    width: 50px;
+    height: 50px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* .PlayButton img {
+    width: 30px;
+    height: 30px;
+} */
+
+.PopSongs:hover img {
+    opacity: 0.7;
+}
+
+/* ketika di hover, playbutton muncul */
+/* .PopSongs:hover .PlayButton {
+    opacity: 1;
+} */
+
+/* R&B */
+.RBSongsContainer h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    margin-left: 10px;
+}
+
+.RBSongsCollection {
+    display: flex;
+    gap: 25px;
+    padding-bottom: 10px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 10px;
+    scrollbar-width: thin; 
+    scrollbar-color: rgba(139, 0, 0, 0.7) #000; 
+    min-height: 280px;
+}
+
+.RBSongsCollection:hover {
+    scrollbar-color: rgb(255, 0, 0) #000;
+}
+
+.RBSongs {
+    min-width: 200px;
+    max-width: 200px;
+    background-color: transparent;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.RBSongs:hover {
+    transform: scale(1.05);
+}
+
+.RBSongs img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.RBSongs h3 {
+    font-size: 16px;
+    margin: 10px 0 1px 0;
+}
+
+.RBSongs h4 {
+    font-size: 14px;
+    color: #bbb;
+    margin: 0;
+    display: block;
+    white-space: normal;
+}
+
+.RBSongs h5 {
+    font-size: 12px;
+    color: #888;
+    margin-top: 15px;
+    text-align: left;
+    display: block;
+    white-space: normal;
+}
+
+.RBSongs:hover img {
+    opacity: 0.7;
+}
+
+/* ketika di hover, playbutton muncul
+.RBSongs:hover .PlayButton {
+    opacity: 1;
+} */
+
+/* K-Pop */
+.KPopSongsContainer h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    margin-left: 10px;
+}
+
+.KPopSongsCollection {
+    display: flex;
+    gap: 25px;
+    padding-bottom: 10px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 10px;
+    scrollbar-width: thin; 
+    scrollbar-color: rgba(139, 0, 0, 0.7) #000; 
+    min-height: 280px;
+}
+
+.KPopSongsCollection:hover {
+    scrollbar-color: rgb(255, 0, 0) #000;
+}
+
+.KPopSongs {
+    min-width: 200px;
+    max-width: 200px;
+    background-color: transparent;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.KPopSongs:hover {
+    transform: scale(1.05);
+}
+
+.KPopSongs img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.KPopSongs h3 {
+    font-size: 16px;
+    margin: 10px 0 1px 0;
+}
+
+.KPopSongs h4 {
+    font-size: 14px;
+    color: #bbb;
+    margin: 0;
+    display: block;
+    white-space: normal;
+}
+
+.KPopSongs h5 {
+    font-size: 12px;
+    color: #888;
+    margin-top: 15px;
+    text-align: left;
+    display: block;
+    white-space: normal;
+}
+
+.KPopSongs:hover img {
+    opacity: 0.7;
+}
+
+/* ketika di hover, playbutton muncul */
+/* .KPopSongs:hover .PlayButton {
+    opacity: 1;
+} */
+
+/* Footer */
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 2px 2px 2px 2px rgba(255, 0, 0, 0.3);
+  }
+  
+  .TopSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background-color: rgb(13, 13, 13);
+  }
+  
+  .SocialText {
+    font-size: 20px;
+    width: 400px;
+    margin: 0;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgb(222, 0, 0);
+    transition: 0.5s;
+  }
+  
+  .SocialText:hover {
+    color: rgb(222, 0, 0);
+    transform: scale(1.1);
+    cursor: default;
+    border-bottom: 1px solid white;
+    padding: 10px 0px;
+  }
+  
+  .TopSection .Socials{
+    display: flex;
+    margin: 10px 0 30px 0;
+    gap: 20px;
+  }
+  
+  .TopSection .TopText {
+    font-size: 30px;
+    color: rgb(222, 0, 0);
+    transition: 0.5s;
+  }
+  
+  .TopSection .TopText:hover {
+    transform: scale(1.1);
+    padding-bottom: 10px;
+    cursor: default;
+  }
+  
+  .TopSection .Desc{
+    margin: 20px 0 15px 0;
+    width: 1000px;
+    text-align: center;
+  }
+  
+  .TopSection p {
+    margin: 20px 0 15px 0;
+    text-align: center;
+  }
+  
+  .TopSection img{
+    width: 35px;
+    height: 35px;
+    border-radius: 10px;
+    transition: 0.5s;
+  }
+  
+  .TopSection img:hover {
+    transform: scale(1.5);
+    padding: 0 10px;
+  }
+  
+  .BottomSection {
+    background-color: rgb(10, 10, 10);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    color: rgb(139, 0, 0);
+  }
+
+/* Mobile Responsive Styles */
+@media screen and (max-width: 800px) {
+  nav {
+    flex-wrap: wrap;
+    padding: 15px 20px;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .NavBox1 {
+    margin: 0 auto;
+    justify-content: center;
+    width: 100%;
+    padding: 0;
+  }
+
+  .NavBox1:hover {
+    padding: 0;
+  }
+
+  .NavBox1 p {
+    font-size: 28px;
+  }
+
+  .LinkContent {
+    width: 100%;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+
+  .LinkContent a {
+    font-size: 18px;
+  }
+  
+  .Dropdown > a {
+    font-size: 18px;
+  }
+
+  .DropdownContent {
+    left: 0;
+    min-width: 120px;
+  }
+
+  .NavBox2 {
+    margin: 0 auto;
+    width: 100%;
+    justify-content: center;
+    padding-top: 10px;
+    font-size: 30px;
+  }
+
+  .NavBox2 p {
+    font-size: 16px;
+  }
+
+.AnchorSongDetail {
+  text-decoration: none;
+  color: white;
+}
+
+.PopSongsContainer h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+    margin-left: 10px;
+}
+
+.PopSongsCollection {
+    display: flex;
+    gap: 15px;
+    padding-bottom: 10px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 10px;
+    scrollbar-width: thin; 
+    scrollbar-color: rgba(139, 0, 0, 0.7) #000; 
+    min-height: 200px;
+}
+
+.PopSongs {
+    min-width: 200px;
+    max-width: 200px;
+    background-color: transparent;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.PopSongs img {
+    width: 190px;
+    height: 190px;
+    border-radius: 10px;
+}
+
+.PopSongs h3 {
+    font-size: 13px;
+    margin: 10px 0 1px 0;
+}
+
+.PopSongs h4 {
+    font-size: 11px;
+    color: #bbb;
+    margin: 0;
+    display: block;
+    white-space: normal;
+}
+
+.PopSongs h5 {
+    font-size: 10px;
+    color: #888;
+    margin-top: 15px;
+    text-align: left;
+    display: block;
+    white-space: normal;
+}
+
+.KPopSongsContainer h2 {
+  font-size: 25px;
+  margin-bottom: 15px;
+  margin-left: 10px;
+}
+
+.KPopSongsCollection {
+  display: flex;
+  gap: 15px;
+  padding-bottom: 10px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding-bottom: 10px;
+  scrollbar-width: thin; 
+  scrollbar-color: rgba(139, 0, 0, 0.7) #000; 
+  min-height: 200px;
+}
+
+.KPopSongs {
+  min-width: 200px;
+  max-width: 200px;
+  background-color: transparent;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  transition: transform 0.3s ease;
+  display: inline-block;
+}
+
+.KPopSongs img {
+  width: 190px;
+  height: 190px;
+  border-radius: 10px;
+}
+
+.KPopSongs h3 {
+  font-size: 13px;
+  margin: 10px 0 1px 0;
+}
+
+.KPopSongs h4 {
+  font-size: 11px;
+  color: #bbb;
+  margin: 0;
+  display: block;
+  white-space: normal;
+}
+
+.KPopSongs h5 {
+  font-size: 10px;
+  color: #888;
+  margin-top: 15px;
+  text-align: left;
+  display: block;
+  white-space: normal;
+}
+
+.KPopSongsContainer h2 {
+  font-size: 25px;
+  margin-bottom: 15px;
+  margin-left: 10px;
+}
+
+.KPopSongsCollection {
+  display: flex;
+  gap: 15px;
+  padding-bottom: 10px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding-bottom: 10px;
+  scrollbar-width: thin; 
+  scrollbar-color: rgba(139, 0, 0, 0.7) #000; 
+  min-height: 200px;
+}
+
+.KPopSongs {
+  min-width: 200px;
+  max-width: 200px;
+  background-color: transparent;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  transition: transform 0.3s ease;
+  display: inline-block;
+}
+
+.KPopSongs img {
+  width: 190px;
+  height: 190px;
+  border-radius: 10px;
+}
+
+.KPopSongs h3 {
+  font-size: 13px;
+  margin: 10px 0 1px 0;
+}
+
+.KPopSongs h4 {
+  font-size: 11px;
+  color: #bbb;
+  margin: 0;
+  display: block;
+  white-space: normal;
+}
+
+.KPopSongs h5 {
+  font-size: 10px;
+  color: #888;
+  margin-top: 15px;
+  text-align: left;
+  display: block;
+  white-space: normal;
+}
+
+  footer {
+    font-size: 14px;
+  }
+
+  .TopSection .TopText {
+    font-size: 30px;
+  }
+
+  .TopSection .SocialText {
+    width: 100%;
+    font-size: 16px;
+    border-bottom: 1px solid rgb(222, 0, 0);
+  }
+
+  .TopSection .Desc {
+    width: 90vw;
+    font-size: 17px;
+  }
+
+  .TopSection .Socials {
+    gap: 40px;
+  }
+
+  .TopSection .Socials img {
+    width: 50px;
+    height: 50px;
+  }
+}

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="Home.css">
+    <link rel="icon" href="/Assets/HomeAssets/LogoIcon.png">
+    <script src="/Assets/HomeAssets/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="NavBox1">
+          <img src="/Assets/HomeAssets/LogoIcon.png" alt="">
+          <p>CGroovy</p>
+        </div>
+    
+        <div class="LinkContent">
+          <a class="selectedPage" href="Home.html">Home</a>
+          <div class="Dropdown">
+            <a href="SongCollection.html">Songs</a>
+            <div class="DropdownContent">
+              <a href="SongCollection.html#Pop">Pop</a>
+              <a href="SongCollection.html#R&B">R&B</a>
+              <a href="SongCollection.html#K-Pop">K-Pop</a>
+            </div>
+          </div>
+          <a href="AboutUs.html">About Us</a>
+        </div>
+    
+        <a href="Register.html">
+          <div class="NavBox2">
+          <p>Register Now |</p>
+          <img src="Assets/HomeAssets/TestProfile.png" alt="">
+        </div>
+        </a>
+      </nav>
+
+      <div class="AdvertisingContainer">
+        <img class="AdvertisingImage" src="/Assets/HomeAssets/advertising content.jpg" alt="">
+      
+        <div class="AdvertisingOverlay">
+          <div class="AdvertisingText">
+            <h1 class="AdvertisingTextTitle">Ordinary</h1>
+            <p class="AdvertisingTextInfo">Released on February 7, 2025, through Atlantic Records.</p>
+          </div>
+          <a href="SongCollection.html"><button class="AdvertisingButton">Listen Now</button></a>
+        </div>
+      </div>
+      
+    <div class="BestSellerSongContainer">
+
+        <h1 class="Title">Your Ultimate Music Streaming Experience.</h1>
+
+        <h2 class="BestSellerSongTitle">Top Songs</h2>
+
+        <div class="BestSellerSong">
+            <div class="Song">
+              <div class="SongOverlay"></div>
+                <img class="SongImage" src="/Assets/HomeAssets/the chase.jpeg" alt="">
+                <div class="Play-Button">
+                    <img src="/Assets/HomeAssets/Play Button.png" alt="Play">
+                </div>
+                <h3 class="SongTitle">1. The Chase</h3>
+                <h4 class="SongArtist">Hearts2Hearts</h4>
+            </div>
+            <div class="Song">
+                <img class="SongImage" src="/Assets/HomeAssets/you'll be in my heart.jpeg" alt="">
+                <div class="Play-Button">
+                    <img src="/Assets/HomeAssets/Play Button.png" alt="Play">
+                </div>
+                <h3 class="SongTitle">2. You'll Be in My Heart</h3>
+                <h4 class="SongArtist">NIKI</h4>
+            </div>
+            <div class="Song">
+                <img class="SongImage" src="/Assets/HomeAssets/anything.jpeg" alt="">
+                <div class="Play-Button">
+                    <img src="/Assets/HomeAssets/Play Button.png" alt="Play">
+                </div>
+                <h3 class="SongTitle">3. anything</h3>
+                <h4 class="SongArtist">Adrianne Lenker</h4>
+            </div>
+        </div>
+    </div>
+
+    <div class="RecommendationSongContainer">
+      <h2 class="RecommendationSongTitle">Recommended Songs For You</h2>
+    
+      <div class="ButtonContainer">
+        <button class="SliderButton" id="prevBtn">&#10094;</button>
+
+      <div class="SongSlider">
+        <div class="Slide active">
+          <img class="SongSliderImage" src="/Assets/HomeAssets/when i was your man.jpeg" alt="">
+          <div class="SliderDescription">
+            <h3 class="CurrentTitle">When I Was Your Man</h3>
+            <h4 class="CurrentArtist">Bruno Mars</h4>
+          </div>
+        </div>
+    
+        <div class="Slide">
+          <img class="SongSliderImage" src="/Assets/HomeAssets/ilysb.jpeg" alt="">
+          <div class="SliderDescription">
+            <h3 class="CurrentTitle">ILYSB</h3>
+            <h4 class="CurrentArtist">LANY</h4>
+          </div>
+        </div>
+    
+        <div class="Slide">
+          <img class="SongSliderImage" src="/Assets/HomeAssets/taste.jpeg" alt="">
+          <div class="SliderDescription">
+            <h3 class="CurrentTitle">Taste</h3>
+            <h4 class="CurrentArtist">Sabrina Carpenter</h4>
+          </div>
+        </div>
+    
+        <div class="Slide">
+          <img class="SongSliderImage" src="/Assets/HomeAssets/blue.jpeg" alt="">
+          <div class="SliderDescription">
+            <h3 class="CurrentTitle">blue</h3>
+            <h4 class="CurrentArtist">yung kai</h4>
+          </div>
+        </div>
+    
+        <div class="Slide">
+          <img class="SongSliderImage" src="/Assets/HomeAssets/backburner.jpeg" alt="">
+          <div class="SliderDescription">
+            <h3 class="CurrentTitle">Backburner</h3>
+            <h4 class="CurrentArtist">NIKI</h4>
+          </div>
+        </div>
+
+      </div>
+    
+        <button class="SliderButton" id="nextBtn">&#10095;</button>
+      </div>
+    </div>    
+  
+    <!-- jquery animation -->
+    <script src="Home.js"></script>
+
+    <footer>
+        <div class="TopSection">
+          <p class="TopText">🎶 Enjoying your time here?</p>
+          <p class="Desc">We&#39;re glad to hear it. If you&#39;re ready to turn ideas into music, let&#39;s talk. From production to sound design, we&#39;re here to collaborate and create something unforgettable.</p>
+          <p class="SocialText">Connect with us on social media</p>
+          <div class="Socials">
+            <a href=""><img src="Assets/HomeAssets/InstagramLogo.png" alt=""></a>
+            <a href=""><img src="Assets/HomeAssets/GmailLogo.png" alt=""></a>
+            <a href=""><img src="Assets/HomeAssets/FacebookLogo.png" alt=""></a>
+            <a href=""><img src="Assets/HomeAssets/XLogo.png" alt=""></a>
+          </div>
+        </div>
+    
+        <div class="BottomSection">
+          <p>&copy; 2025 CGroovy. All rights reserved.</p>
+        </div>
+      </footer>
+
+</body>
+
+</html>

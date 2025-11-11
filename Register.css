@@ -1,0 +1,277 @@
+html {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    background-color: rgb(20, 20, 20);
+    color: white;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+/* The Outer Box */
+.MiddleBox {
+  background-color: rgb(17, 17, 17);
+  height: fit-content;
+  box-shadow: 2px 2px 2px rgba(255, 0, 0, 0.1);
+  border-radius: 20px;
+  transition: 0.5s;
+}
+
+.MiddleBox:hover {
+  box-shadow: 15px 15px 15px rgba(255, 0, 0, 0.1);
+  transform: translateY(-5px);
+}
+
+.FormHeader {
+  font-size: 40px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 30px;
+}
+
+.FormTitle {
+  margin: 20px 0 0 0;
+}
+
+.BrandTitle a {
+  text-decoration: none;
+  color: white;
+}
+
+.BrandTitle span {
+  margin-top: 10px;
+  margin-left: 10px;
+  transition: 0.5s;
+}
+
+.BrandTitle span:hover {
+  color: rgb(222, 0, 0);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.BrandTitle {
+  font-size: 17px;
+
+  margin-top: 12px;
+}
+
+/* Form */
+Form {
+  display: flex;
+  flex-direction: column;
+  padding: 0px 30px;
+}
+
+.InputBox {
+  display: flex;
+  flex-direction: column;
+  margin: 0 50px;
+  transition: 1s;
+}
+
+.InputBox label {
+  margin: 20px 0 15px 10px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.InputBox input {
+  font-size: 15px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(28, 28, 28);
+  color: rgb(175, 175, 175);
+}
+
+.InputBox input:hover {
+  border: 1px solid;
+  border-color: rgb(139, 0, 0);
+  color: white;
+}
+
+.InputBox input:focus {
+  outline: none;
+  border: 1px solid;
+  border-color: rgb(222, 0, 0);
+  color: white;
+}
+
+.GenderBox {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+.GenderLabel {
+  margin-right: 300px;
+  font-size: 15px;
+}
+
+.GenderContent {
+  display: flex;
+  gap: 10px;
+}
+
+.GenderContent:hover {
+  display: flex;
+  gap: 10px;
+  transform: scale(1.05);
+}
+
+.GenderContent input {
+  transform: scale(1.5);
+  accent-color: rgb(222, 0, 0);
+}
+
+.TermsContent {
+  display: flex;
+  flex-direction: column;
+
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.TermBox1 {
+  display: flex;
+  gap: 10px;
+}
+
+.TermsContent input {
+  transform: scale(1.5);
+  accent-color: rgb(222, 0, 0);
+}
+
+.TermBox1 a {
+  text-decoration: none;
+  color: rgb(139, 0, 0);
+  text-decoration: underline;
+}
+
+.TermBox1 a:hover {
+  text-decoration: none;
+  color: rgb(222, 0, 0);
+}
+
+Button {
+  padding: 15px;
+  margin: 0px 30px;
+
+  font-size: 18px;
+  border-radius: 20px;
+  border: none;
+  background-color: rgb(139, 0, 0);
+  color: white;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: rgb(155, 0, 0);
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+
+.Note {
+  width: 500px;
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+
+  color: rgb(135, 135, 135);
+}
+
+
+/* Error MESSAGE */
+.ErrorMsg {
+  display: none;
+  margin: 10px 0 0 10px;
+  font-size: 14px;
+  color: rgb(155, 0, 0);
+  transition: 0.5s;
+}
+
+ /* Mobile Responsive Styles */
+ @media screen and (max-width: 800px) {
+  body {
+    margin: 0;
+    padding: 0 10px;
+    flex-direction: column;
+    height: auto;
+  }
+
+  .MiddleBox {
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 20px auto;
+  }
+
+  .FormHeader {
+    font-size: 30px;
+    padding: 0;
+  }
+
+  .BrandTitle {
+    font-size: 13px;
+    margin-top: 5px;
+  }
+
+  form {
+    padding: 0;
+  }
+
+  .InputBox {
+    margin: 6px 0;
+  }
+
+  .InputBox label {
+    font-size: 13px;
+    margin-bottom: 5px;
+  }
+
+  .InputBox input {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .GenderBox {
+    /* flex-direction: column; */
+    gap: 40px;
+    font-size: 14px;
+    align-items: flex-start;
+  }
+
+  button {
+    width: 80%;
+    padding: 12px;
+    font-size: 15px;
+    margin-top: 15px;
+    margin: 20px auto;
+  }
+
+  .Note {
+    font-size: 11px;
+    width: 100%;
+    padding: 10px 0;
+    text-align: center;
+  }
+
+  .ErrorMsg {
+    font-size: 12px;
+  }
+}
+
